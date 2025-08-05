@@ -1,0 +1,15 @@
+wallet/
+organizations/
+*.block
+*.tx
+*.pem
+*.key
+*.crt
+*.genesis
+*.pb
+*.tar.gz
+*.log
+docker/*_data
+bin/
+.node_modules
+
